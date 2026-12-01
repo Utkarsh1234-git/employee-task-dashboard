@@ -9,8 +9,7 @@ const crmTasks = [
     urgency: "High",
     deadline: "2026-12-01T12:00:00",
     source: "CRM",
-sourceUrl: "http://localhost:5173/source/crm/CRM-101"  },
-  {
+sourceUrl: "/source/crm/CRM-101"},  {
     id: "CRM-102",
     title: "Update customer information",
     description: "Update customer contact and company details.",
@@ -19,7 +18,7 @@ sourceUrl: "http://localhost:5173/source/crm/CRM-101"  },
     urgency: "Medium",
     deadline: "2026-12-03T15:00:00",
     source: "CRM",
-    sourceUrl: "http://localhost:5173/source/crm/CRM-102"
+    sourceUrl: "/source/crm/CRM-102"
   },
   {
     id: "CRM-103",
@@ -30,7 +29,7 @@ sourceUrl: "http://localhost:5173/source/crm/CRM-101"  },
     urgency: "Low",
     deadline: "2026-12-05T10:00:00",
     source: "CRM",
-    sourceUrl: "http://localhost:5173/source/crm/CRM-103"
+    sourceUrl: "/source/crm/CRM-103"
   }
 ];
 

@@ -1,6 +1,5 @@
 
-const API_BASE_URL = "http://localhost:4000/api";
-
+const API_BASE_URL = "https://employee-task-dashboard-fww6.onrender.com/api";
 // Fetch CRM tasks
 export const fetchCRMTasks = async () => {
   const response = await fetch(`${API_BASE_URL}/crm/tasks`);

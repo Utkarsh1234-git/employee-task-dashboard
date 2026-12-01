@@ -9,7 +9,7 @@ const helpdeskTasks = [
     urgency: "High",
     deadline: "2026-12-01T10:00:00",
     source: "Helpdesk",
-sourceUrl: "http://localhost:5173/source/helpdesk/HELP-201"  },
+sourceUrl: "/source/helpdesk/HELP-201 " },
   {
     id: "HELP-202",
     title: "Fix printer connectivity",
@@ -19,7 +19,7 @@ sourceUrl: "http://localhost:5173/source/helpdesk/HELP-201"  },
     urgency: "Medium",
     deadline: "2026-12-04T14:00:00",
     source: "Helpdesk",
-sourceUrl: "http://localhost:5173/source/helpdesk/HELP-202"  },
+sourceUrl: "/source/helpdesk/HELP-202"  },
   {
     id: "HELP-203",
     title: "Install required software",
@@ -29,7 +29,7 @@ sourceUrl: "http://localhost:5173/source/helpdesk/HELP-202"  },
     urgency: "Low",
     deadline: "2026-12-06T16:00:00",
     source: "Helpdesk",
-sourceUrl: "http://localhost:5173/source/helpdesk/HELP-203"  }
+sourceUrl: "/source/helpdesk/HELP-203"  }
 ];
 
 module.exports = helpdeskTasks;
